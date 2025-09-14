@@ -1,0 +1,113 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e9edef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(bgwp.jpg);
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    width: 80%;
+    max-width: 900px;
+}
+
+/* Left Side - Instructions */
+.login-box {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-box h2 {
+    color: #222;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.login-box ol {
+    padding-left: 20px;
+    font-size: 14px;
+    color: #444;
+}
+
+.signup-link {
+    color: #128C7E;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link:hover {
+    text-decoration: underline;
+}
+
+/* Right Side - QR Code */
+.qr-box {
+    width: 50%;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-left: 1px solid #ddd;
+    padding: 30px;
+}
+
+.qr-code {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 15px;
+}
+
+/* Stay Logged In Checkbox */
+.stay-logged-in {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #444;
+}
+
+.stay-logged-in input {
+    margin-right: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 90%;
+    }
+    
+    .login-box, .qr-box {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .qr-box {
+        border-left: none;
+        border-top: 1px solid #ddd;
+    }
+
+    .qr-code {
+        width: 200px;
+        height: 200px;
+    }
+}
